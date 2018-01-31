@@ -21,6 +21,7 @@ Clase: org.fbcmd4j.Main
 ## Métodos
 
 -void main(String[] args) Es el metodo principal para interactuar con el usuario.
+
 -void askToSaveFile(String fileName, ResponseList<Post> posts, Scanner scan) Método que pregunta al usuario si guardara post y la cantidad a guardar
 
 ## org.fbcmd4j.utils.Utils
@@ -33,11 +34,17 @@ Logger login Instancia de la clase Log4j2.
 ## Métodos
 
 -Properties loadConfigFile(String folderName, String fileName Metodo que carga las propiedades del archivo fbcmd4j.properties.
+
 -void configTokens(String folderName, String fileName, Properties props, Scanner scanner) Método para obtener el 'acces_token' que da los permisos para la conexión con Facebook.
+
 -void saveProperties(String folderName, String fileName, Properties props) Genera el archivo de configuracion.
 -Facebook configFacebook(Properties props) Método para inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración del metodo void saveProperties(String folderName, String fileName, Properties props).
+
 -void printPost(Post p) Metodo para imprimir un Post.
+
 -void postStatus(String msg, Facebook fb) Publica un estado en Facebook.
+
 -void postLink(String link, Facebook fb) Publica un link en Facebook.
+
 -String savePostsToFile(String fileName, List<Post> posts) Guarda la información de los Posts en un archivo de texto.
 
