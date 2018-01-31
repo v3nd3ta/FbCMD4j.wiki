@@ -38,6 +38,7 @@ Logger login Instancia de la clase Log4j2.
 -void configTokens(String folderName, String fileName, Properties props, Scanner scanner) Método para obtener el 'acces_token' que da los permisos para la conexión con Facebook.
 
 -void saveProperties(String folderName, String fileName, Properties props) Genera el archivo de configuracion.
+
 -Facebook configFacebook(Properties props) Método para inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración del metodo void saveProperties(String folderName, String fileName, Properties props).
 
 -void printPost(Post p) Metodo para imprimir un Post.
