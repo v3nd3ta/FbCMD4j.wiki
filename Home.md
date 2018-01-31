@@ -49,3 +49,27 @@ Logger login Instancia de la clase Log4j2.
 
 -String savePostsToFile(String fileName, List<Post> posts) Guarda la información de los Posts en un archivo de texto.
 
+
+# Guías
+
+### Clonar el repositorio
+
+- git clone https://github.com/DavidServn/fbcmd4j.git
+
+### Importar a Eclipse
+
+Dar clic en File -> Import -> Existing Projects into Workspace.
+Seleccionar la carpeta donde se clonó el proyecto.
+
+### Exportar .jar
+
+-Dar clic derecho al proyecto en Eclipse.
+-Seleccionar Export -> Runnable JAR file.
+
+### Ejecutar .jar
+
+-Abrir la carpeta bin.
+-Abrir la terminal como administrador en Windows.
+-Navegar a la carpeta fbcmd4j/bin donde se encuentra el archivo fbcmd4j.jar.
+-Ejecutar el comando java -jar fbcmd4j.jar.
+
