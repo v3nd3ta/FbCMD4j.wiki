@@ -52,21 +52,21 @@ Logger login Instancia de la clase Log4j2.
 
 # Guías
 
-### Clonar el repositorio
+### Para clonar el repositorio
 
 - git clone https://github.com/v3nd3ta/FbCMD4j.git
 
-### Importar a Eclipse
+### Para importar a Eclipse
 
 Dar clic en File -> Import -> Existing Projects into Workspace.
 Seleccionar la carpeta donde se clonó el proyecto.
 
-### Exportar .jar
+### Para exportar .jar
 
 -Dar clic derecho al proyecto en Eclipse.
 -Seleccionar Export -> Runnable JAR file.
 
-### Ejecutar .jar
+### Para ejecutar .jar
 
 -Abrir la carpeta bin.
 -Abrir la terminal como administrador en Windows.
