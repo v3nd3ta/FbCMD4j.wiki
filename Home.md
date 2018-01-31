@@ -54,7 +54,7 @@ Logger login Instancia de la clase Log4j2.
 
 ### Clonar el repositorio
 
-- git clone https://github.com/DavidServn/fbcmd4j.git
+- git clone https://github.com/v3nd3ta/FbCMD4j.git
 
 ### Importar a Eclipse
 
