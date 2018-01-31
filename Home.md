@@ -8,7 +8,7 @@ Esta aplicación fue creada con fines educativos para la evidencia del curso com
 ![](https://github.com/v3nd3ta/FbCMD4j/blob/Imagenes/Captura%20de%20pantalla%20(212).png)
 
 
-## # Clases
+## Clases
 Clase: org.fbcmd4j.Main
 -Es la clase principal donde esta el menú para que el usuario lo utilice
 
@@ -32,10 +32,10 @@ Logger login Instancia de la clase Log4j2.
 
 ## Métodos
 
--Properties loadConfigFile(String folderName, String fileName Metodo que carga las propiedades del archivo fbcmd4j.properties
+-Properties loadConfigFile(String folderName, String fileName Metodo que carga las propiedades del archivo fbcmd4j.properties.
 -void configTokens(String folderName, String fileName, Properties props, Scanner scanner) Método para obtener el 'acces_token' que da los permisos para la conexión con Facebook.
 -void saveProperties(String folderName, String fileName, Properties props) Genera el archivo de configuracion.
--Facebook configFacebook(Properties props) Método para inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración del metodo void saveProperties(String folderName, String fileName, Properties props)
+-Facebook configFacebook(Properties props) Método para inicializar la conexión con Facebook utilizando las propiedades dentro del archivo de configuración del metodo void saveProperties(String folderName, String fileName, Properties props).
 -void printPost(Post p) Metodo para imprimir un Post.
 -void postStatus(String msg, Facebook fb) Publica un estado en Facebook.
 -void postLink(String link, Facebook fb) Publica un link en Facebook.
