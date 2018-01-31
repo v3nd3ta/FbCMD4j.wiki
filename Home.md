@@ -6,8 +6,8 @@ Esta aplicación fue creada con fines educativos para la evidencia del curso com
 # Proyecto
 
 ![](https://github.com/v3nd3ta/FbCMD4j/blob/Imagenes/Captura%20de%20pantalla%20(212).png)
-
-
+![](https://github.com/v3nd3ta/FbCMD4j/blob/Imagenes/Captura%20de%20pantalla%20(213).png)
+![](https://github.com/v3nd3ta/FbCMD4j/blob/Imagenes/Captura%20de%20pantalla%20(214).png)
 ### Clases
 Clase: org.fbcmd4j.Main
 -Es la clase principal donde esta el menú para que el usuario lo utilice
