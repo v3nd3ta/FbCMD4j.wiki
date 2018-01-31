@@ -8,30 +8,30 @@ Esta aplicación fue creada con fines educativos para la evidencia del curso com
 ![](https://github.com/v3nd3ta/FbCMD4j/blob/Imagenes/Captura%20de%20pantalla%20(212).png)
 
 
-## Clases
+### Clases
 Clase: org.fbcmd4j.Main
 -Es la clase principal donde esta el menú para que el usuario lo utilice
 
-## Variables
+### Variables
 
 --Logger login Es la instancia de la clase Log4j2.
 -String C_Dir Es el nombre de la carpeta de configuración.
 -String C_File Es el nombre del archivo de configuración.
 
-## Métodos
+### Métodos
 
 -void main(String[] args) Es el metodo principal para interactuar con el usuario.
 
 -void askToSaveFile(String fileName, ResponseList<Post> posts, Scanner scan) Método que pregunta al usuario si guardara post y la cantidad a guardar
 
-## org.fbcmd4j.utils.Utils
+### org.fbcmd4j.utils.Utils
 Clase para la conexión con el API de Facebook.
 
-Variables
+### Variables
 
 Logger login Instancia de la clase Log4j2.
 
-## Métodos
+### Métodos
 
 -Properties loadConfigFile(String folderName, String fileName Metodo que carga las propiedades del archivo fbcmd4j.properties.
 
